@@ -93,6 +93,7 @@
     }
 
     echo $odpoved;
+    echo "<br>";
     ?>
 </body>
 
