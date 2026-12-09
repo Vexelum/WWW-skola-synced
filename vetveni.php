@@ -84,7 +84,7 @@
             $odpoved .= " a lichá.";
         }
     } else {
-        $odpoved = "Hodnota proměnné \"$x\" je záporná";
+        $odpoved = "Hodnota proměnné $x je záporná";
         if ($x % 2 == 0) {
             $odpoved .= " a sudá.";
         } else {
