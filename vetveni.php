@@ -77,14 +77,14 @@
         Pomocí větvení typu IF... ELSE a dalčích větveních zanořených rozhodněte o tom, zda je hodnota proměnné $x kladná nebo záporná nebo lichá nebo sudá. Pro každou možnost vypište odpovídající text. Např: "Hodnota proměnné $x je kladná a sudá." nebo "Hodnota proměnné $x je záporná a lichá." Nulu vyřešte jako samostatnou větev.
         */
     if ($x > 0) {
-        $odpoved = "Hodnota proměnné $x je kladná";
+        $odpoved = "Hodnota $x je kladná";
         if ($x % 2 == 0) {
             $odpoved .= " a sudá.";
         } else {
             $odpoved .= " a lichá.";
         }
     } else {
-        $odpoved = "Hodnota proměnné $x je záporná";
+        $odpoved = "Hodnota $x je záporná";
         if ($x % 2 == 0) {
             $odpoved .= " a sudá.";
         } else {
