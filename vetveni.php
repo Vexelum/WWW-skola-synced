@@ -77,6 +77,10 @@
         else {
             echo "Nula";
         }
+        echo "<hr>";
+        /*
+        Pomocí větvení typu IF... ELSE a dalčích větveních zanořených rozhodněte o tom, zda je hodnota proměnné $x kladná nebo záporná nebo lichá nebo sudá. Pro každou možnost vypište odpovídající text. Např: "Hodnota proměnné $x je kladná a sudá." nebo "Hodnota proměnné $x je záporná a lichá." Nulu vyřešte jako samostatnou větev.
+        */
 
     ?>    
 </body>
