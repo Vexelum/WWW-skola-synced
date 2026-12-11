@@ -50,7 +50,7 @@
         -na malá písmena: strtolower (string to lower)
                 strtolower($promenna);
         -na velká písmena strtoupper();
-
+        -první velké písmeno: ucfirst();
         */
         $volba = ""; //Možnosti: ano, ne, nevím
         strtolower($volba);
@@ -73,7 +73,9 @@
 
             default:
                 echo "<span class='dulezite'>Neplatná volba</span>";
-        }
+        };
+        $prijmení = "zajic";
+        $prijmení = ucfirst($prijmení);
     ?>
 </body>
 </html>
