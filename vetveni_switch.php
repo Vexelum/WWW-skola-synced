@@ -42,7 +42,7 @@
             - větev default je nepovinná, může být použita jen jednou, musí být zapsána jako poslední, nesmí obsahovat žádnou podmínku
         */
         //pomocí větvení switch rozhodněte jestli je obsah proměnné $volba ANO,NE,NEVÍM. Hodnotu proměnné vypište a připište k ní, že se jedná o testovací hlasování. V případě jiné hodnoty vypište že se jedná o neplatnou volbu
-
+        //Vyřeše problém toho že naše větvení dokáže pracovat jen s malými písmeny.
         $volba = ""; //Možnosti: ano, ne, nevím
         switch ($volba) 
         {
