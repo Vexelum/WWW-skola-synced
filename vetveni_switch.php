@@ -7,6 +7,11 @@
         h1,h2 {
             text-align: center;
             color: teal;
+
+            .dulezite{
+                font-weight: bold;
+                color: red;
+            };
         }
     </style>
 </head>
@@ -38,7 +43,27 @@
         */
         //pomocí větvení switch rozhodněte jestli je obsah proměnné $volba ANO,NE,NEVÍM. Hodnotu proměnné vypište a připište k ní, že se jedná o testovací hlasování. V případě jiné hodnoty vypište že se jedná o neplatnou volbu
 
-        $volba = ""; //
+        $volba = ""; //Možnosti: ano, ne, nevím
+        switch ($volba) 
+        {
+            case "ano":
+                echo "<span class='dulezite'>Vaše volba je $volba</span>";
+                echo "<br> Jedná se o testovací hlasování";
+                break;
+
+            case "ne":
+                echo "<span class='dulezite'>Vaše volba je $volba</span>";
+                echo "<br> Jedná se o testovací hlasování";
+                break;
+
+            case "nevím":
+                echo "<span class='dulezite'>Vaše volba je $volba</span>";
+                echo "<br> Jedná se o testovací hlasování";
+                break;
+
+            default:
+                echo "<span class='dulezite'>Neplatná volba</span>";
+        }
     ?>
 </body>
 </html>
