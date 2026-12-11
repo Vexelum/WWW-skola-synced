@@ -94,7 +94,6 @@
 
     echo $odpoved;
     echo "<br>";
-    test test test
     ?>
 </body>
 
