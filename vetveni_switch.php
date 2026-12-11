@@ -30,9 +30,15 @@
                 //blok kódu který se spustí pokud je  hodnota promměné hodna hodnotě 2
             
             default:
-                //blok kódu který se spustí pokud hodnota proměnné není hodna hodnotě hodnot
+                //blok kódu který se spustí pokud hodnota proměnné není rova žádné proměnné z předchozích hodnot
             }
+            - může obsahovat libovolný počet větví case
+            - každá větev case musí být ukončena příkazem break
+            - větev default je nepovinná, může být použita jen jednou, musí být zapsána jako poslední, nesmí obsahovat žádnou podmínku
         */
+        //pomocí větvení switch rozhodněte jestli je obsah proměnné $volba ANO,NE,NEVÍM. Hodnotu proměnné vypište a připište k ní, že se jedná o testovací hlasování. V případě jiné hodnoty vypište že se jedná o neplatnou volbu
+
+        $volba = ""; //
     ?>
 </body>
 </html>
