@@ -24,6 +24,13 @@
             {
             case 'hodnota1'
                 //blok kódu který se spustí pokud je  hodnota promměné hodna hodnotě 1
+                break;
+
+            case 'hodnota2':
+                //blok kódu který se spustí pokud je  hodnota promměné hodna hodnotě 2
+            
+            default:
+                //blok kódu který se spustí pokud hodnota proměnné není hodna hodnotě hodnot
             }
         */
     ?>
