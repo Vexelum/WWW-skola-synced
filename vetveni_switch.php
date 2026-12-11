@@ -43,7 +43,17 @@
         */
         //pomocí větvení switch rozhodněte jestli je obsah proměnné $volba ANO,NE,NEVÍM. Hodnotu proměnné vypište a připište k ní, že se jedná o testovací hlasování. V případě jiné hodnoty vypište že se jedná o neplatnou volbu
         //Vyřeše problém toho že naše větvení dokáže pracovat jen s malými písmeny.
+
+        /*
+        Poznámka:
+        Převod řetězců z malých písmen na velká a obráceně:
+        -na malá písmena: strtolower (string to lower)
+                strtolower($promenna);
+        -na velká písmena strtoupper();
+
+        */
         $volba = ""; //Možnosti: ano, ne, nevím
+        strtolower($volba);
         switch ($volba) 
         {
             case "ano":
