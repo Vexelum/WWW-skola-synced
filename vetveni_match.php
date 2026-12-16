@@ -8,6 +8,11 @@
             font-size: 18px;
             background-color: orangered;
         }
+        .ok{
+            font-size: 18px;
+            background-color: orangered;
+            color: green;
+        }
     </style>
 </head>
 <body>
@@ -37,8 +42,10 @@
     $stav = 200; //200,201,404,500,501
     echo match($stav)
         {
-            200 => "<span class='dulezite'>Stránka úspěšně načtena</span>",
-
+            200, 201 => "<span class='ok'>Stránka úspěšně načtena</span>",
+            404 => "<span class='ok'>Stránka nenalezena</span>",
+            500, 501 => "<span class='ok'>Chyba serveru</span>",
+            default => "<span class='dulezite'>Neznámá chyba</span>",
         };
 
     ?>
