@@ -33,6 +33,14 @@
             };
     */
     // Na základě hodnoty $stav vypište uživateli hlášku o stavu načtení stránky. Hodnoty které můžou nastat jsou 200 a 201 což je stránka úspěšně načtea, 404 - stránka nenalezena, 500.501 - Chyba serveru. V případě jiné hodnoty vypište neznámá chyba.
+
+    $stav = 200; //200,201,404,500,501
+    echo match($stav)
+        {
+            200 => "<span class='dulezite'>Stránka úspěšně načtena</span>",
+
+        };
+
     ?>
 </body>
 </html>
