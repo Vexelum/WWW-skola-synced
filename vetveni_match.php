@@ -47,7 +47,20 @@
             500, 501 => "<span class='ok'>Chyba serveru</span>",
             default => "<span class='dulezite'>Neznámá chyba</span>",
         };
+    echo "<br>";
     //vypište jaká bude cena vstupenky na akci, když víte že: děti do 6 let neplatí, senioři nad 65 let platí 100 kč, studenti do 26 let, kteří mají isic platí 120kč a běžné stupné stojí o výkendu 250 kč a v pracovní dny 200 kč
+    $vek = 3;
+    $den = "";
+    $isic = TRUE;
+    $cena = match(TRUE)
+    {
+        $vek <= 6 => 0,
+        $vek >= 65 => 100,
+        $isic and $vek < 26 => 120,
+        $den === "sobota", $den === "neděle" => 250,
+        default => 200
+    };
+    echo "<span class='ok'>Cena vstupenky je: $cena kč.</span>";
     ?>
 </body>
 </html>
